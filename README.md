@@ -35,6 +35,6 @@ In the second terminal, run kafka-producer as follows:
 
 	python3 producer.py
 
-You’ll immediately a message printed out in the terminals. Remember that the Producer sleeps for a random number of seconds before sending the next message. It’s best to leave both windows running for a minute or so, just to verify everything is working properly.
+You’ll immediately see a message printed out in the terminals. Remember that the Producer sleeps for a random number of seconds before sending the next message. It’s best to leave both windows running for a minute or so, just to verify everything is working properly.
 
 
